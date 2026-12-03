@@ -1,0 +1,31 @@
+# Secrets & Credentials
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*kubeconfig*
+secrets.yaml
+secrets.yml
+
+# Helm
+*.tgz
+charts/
+tmpcharts/
+
+# Python / Node / Go / General App Artifacts
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+node_modules/
+dist/
+build/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
